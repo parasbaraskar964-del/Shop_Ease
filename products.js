@@ -1,0 +1,43 @@
+// ==========================================================
+// PRODUCTS: change names, prices, photos and stock here.
+// To add a product, copy one block and give it a new id.
+// To use a new photo, put it in this folder and type its name.
+// ==========================================================
+const PRODUCTS = [
+  { id: 1, name: "Wireless Headphones", category: "Electronics", price: 2499, oldPrice: 3119,
+    stock: 25, rating: 4.5, reviews: 77, photo: "sh1.jpg",
+    about: "Over-ear Bluetooth headphones with deep bass and 30 hours of battery life." },
+  { id: 2, name: "Smart Watch", category: "Electronics", price: 3999, oldPrice: 5399,
+    stock: 15, rating: 4.0, reviews: 114, photo: "sh2.jpg",
+    about: "Fitness tracking, heart-rate monitor and notifications on your wrist." },
+  { id: 3, name: "Bluetooth Speaker", category: "Electronics", price: 1799, oldPrice: 2609,
+    stock: 30, rating: 4.7, reviews: 151, photo: "sh3.jpg",
+    about: "Portable waterproof speaker with 12 hours of playtime." },
+  { id: 4, name: "Laptop Backpack", category: "Fashion", price: 1299, oldPrice: 1489,
+    stock: 40, rating: 4.2, reviews: 188, photo: "sh4.jpg",
+    about: "Water-resistant backpack with a padded compartment for 15.6 inch laptops." },
+  { id: 5, name: "Running Shoes", category: "Fashion", price: 2199, oldPrice: 2749,
+    stock: 20, rating: 4.9, reviews: 225, photo: "sh5.jpg",
+    about: "Lightweight, breathable shoes with cushioned soles for daily runs." },
+  { id: 6, name: "Sunglasses", category: "Fashion", price: 799, oldPrice: 1079,
+    stock: 50, rating: 4.4, reviews: 262, photo: "sh6.jpg",
+    about: "UV400 protection polarized sunglasses with a classic frame." },
+  { id: 7, name: "Cotton T-Shirt", category: "Fashion", price: 499, oldPrice: 719,
+    stock: 100, rating: 3.9, reviews: 299, photo: "sh7.jpg",
+    about: "Soft 100% cotton crew-neck t-shirt for everyday wear." },
+  { id: 8, name: "Coffee Mug", category: "Home", price: 299, oldPrice: 339,
+    stock: 80, rating: 4.6, reviews: 336, photo: "sh8.jpg",
+    about: "Ceramic 350 ml mug, microwave and dishwasher safe." },
+  { id: 9, name: "Desk Lamp", category: "Home", price: 899, oldPrice: 1119,
+    stock: 35, rating: 4.1, reviews: 373, photo: "lamp.svg",
+    about: "LED desk lamp with 3 brightness modes and a USB charging port." },
+  { id: 10, name: "Water Bottle", category: "Home", price: 649, oldPrice: 879,
+    stock: 60, rating: 4.8, reviews: 410, photo: "sh9.jpg",
+    about: "Blue glass water bottle with an airtight clip-on cap." },
+  { id: 11, name: "Notebook Set", category: "Stationery", price: 349, oldPrice: 509,
+    stock: 75, rating: 4.3, reviews: 447, photo: "sh10.jpg",
+    about: "Set of 4 ruled spiral notebooks in bright colours." },
+  { id: 12, name: "Gel Pen Pack", category: "Stationery", price: 199, oldPrice: 229,
+    stock: 120, rating: 3.8, reviews: 484, photo: "sh11.jpg",
+    about: "Pack of 10 smooth-writing waterproof-ink gel pens." },
+];
